@@ -1,10 +1,12 @@
-# wisprrr
+<p align="center"><img src="logo.png" width="128" height="128" alt="wisprrr"></p>
+
+<h1 align="center">wisprrr</h1>
 
 Hold a key, speak, and your words land at the cursor — in English or romanized Hinglish. A native macOS dictation app, and a meeting notetaker.
 
 ## Download
 
-**[⬇ Download wisprrr 0.1.0](https://github.com/vansh-comprint/wisprrr-prod/releases/latest)** — macOS 14+, Apple Silicon.
+**[⬇ Download wisprrr](https://github.com/vansh-comprint/wisprrr-prod/releases/latest/download/wisprrr.dmg)** — macOS 14+, Apple Silicon.
 
 Notarized by Apple, so it opens without warnings.
 
