@@ -3,12 +3,12 @@
   <channel>
     <title>wisprrr</title>
     <item>
-      <title>0.1.3</title>
-      <pubDate>Mon, 07 Sep 2026 15:45:19 +0000</pubDate>
-      <sparkle:version>68</sparkle:version>
-      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <title>0.1.4</title>
+      <pubDate>Tue, 08 Sep 2026 08:02:12 +0000</pubDate>
+      <sparkle:version>70</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/vansh-comprint/wisprrr-prod/releases/download/v0.1.3/wisprrr.dmg" sparkle:edSignature="Ic4XL1nUAjP117BX32wutYancOmqM8u0ecPCOgkwN+MoaHm+EDnscevngQ7Tsk8gXD8WaA6oO93JWLsNwHZuAw==" length="3731220" type="application/octet-stream"/>
+      <enclosure url="https://github.com/vansh-comprint/wisprrr-prod/releases/download/v0.1.4/wisprrr.dmg" sparkle:edSignature="zFA2K5zx615SCPEqaH2O0z4W3VYESVXbjmt9UiL5OFxMgbywSrdV19hqRUyxNuTB+v8sJS0cfZ9aGr1/XWciAA==" length="3716564" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
